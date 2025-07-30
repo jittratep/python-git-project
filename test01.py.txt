@@ -11,4 +11,9 @@ git log --oneline
 
 git status
 git add test01.py
-git commit
+git commi
+
+หน้าต่าง Vim
+กด i เพื่อแก้ไข
+กด esc เพื่อรอรับคำสั่ง
+พิมพ์ :wq<Enter> เพื่อบันทึกและออกจาก Vim
