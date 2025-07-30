@@ -1,0 +1,14 @@
+git init
+git branch -m master main
+git status
+git add test01.py
+git commit -m "ข้อความ"
+git status
+git log
+git log --oneline
+
+แก้ไขไฟล์ test01.py
+
+git status
+git add test01.py
+git commit
