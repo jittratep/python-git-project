@@ -1,7 +1,12 @@
 import config
+import datetime # เพิ่มบรรทัดนี้
+
+# ... โค้ดเดิม
 
 def say_hello(name):
+   now = datetime.datetime.now() # เพิ่มบรรทัดนี้
    print(f"Hello, {name} from {config.APP_NAME}!")
+   print(f"Today is {now.strftime('%Y-%m-%d')}.") # เพิ่มบรรทัดนี้
 
 def greet_user():
    name = input("Please enter your name: ")
@@ -9,3 +14,5 @@ def greet_user():
 
 if __name__ == "__main__":
    greet_user()
+
+# ... โค้ดเดิม
