@@ -5,7 +5,7 @@ import datetime # เพิ่มบรรทัดนี้
 
 def say_hello(name):
    now = datetime.datetime.now() # เพิ่มบรรทัดนี้
-   print(f"Goodbye, {name} from {config.APP_NAME}!") # แก้ไขเป็น 'Goodbye'
+   print(f"Tae, {name} from {config.APP_NAME}!") # แก้ไขเป็น 'Tae'
    print(f"Today is {now.strftime('%Y-%m-%d')}.") # เพิ่มบรรทัดนี้
 
 def greet_user():
